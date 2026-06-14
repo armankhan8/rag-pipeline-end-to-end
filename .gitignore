@@ -1,0 +1,10 @@
+/venv/
+.env
+
+# Video & media assets (do not push to GitHub)
+IMG_6913.MOV
+IMG_6926.PNG
+Kondli Bangar 7.m4a
+Rag Final PIpeline.mov
+Screen Recording*.mov
+.gradio
